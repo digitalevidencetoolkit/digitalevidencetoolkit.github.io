@@ -1,5 +1,6 @@
 ---
-title: Five small problems with proving when something existed
+title: Four small problems with proving when something existed
+slug: five-small-problems-with-proving-when-something-existed
 description: Notes from the workbench as we start building Zeitwerk — and a few questions we'd like to ask you.
 author: Basile Simon
 date: 2026-06-22
@@ -12,11 +13,13 @@ So here are four small, stubborn problems _I think_ I keep running into. They're
 
 > 👋 If any of these resonate, or sound wrong to you, please be in touch: `<basile@digitalevidencetoolkit.org>`
 
-## 1. The receipt is the proof, and receipts get lost
+## 1. The proof is in the receipts... but receipts get lost
 
-With [OpenTimestamps](https://opentimestamps.org/), your first receipt is a tiny, temporary "pending" submission. It only becomes a "real" proof later, once your hash has been batched into a Merkle tree and confirmed in a Bitcoin block – an hour or more later. _You're expected_ to come back and upgrade it.
+With [OpenTimestamps](https://opentimestamps.org/), your first receipt is a tiny, temporary "pending" submission. It only becomes a "real" proof later, once your hash has been batched into a Merkle tree and confirmed in a Bitcoin block – an hour or more later. _**You** are expected_ to come back and upgrade it.
 
-That puts the operational burden on _you_, the investigator: hold onto a small file, remember to finalise it, and don't lose it – because if you lose the receipt, you lose the proof entirely. Sounds to me like a fragile place to keep something important.
+That puts the operational burden on _you_, the investigator: hold onto a small file, remember to finalise it, and don't lose it – because if you lose the receipt, you lose the proof entirely. 
+
+Sounds to me like a fragile place to keep something this important?
 
 ## 2. The proof might reveal more than you want it to
 

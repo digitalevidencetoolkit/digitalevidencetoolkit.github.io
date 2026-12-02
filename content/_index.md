@@ -5,8 +5,8 @@ lastmod: 2025-12-01
 
 
 <div style="background: linear-gradient(135deg, #e8f4f8 0%, #d4e9f0 100%); border-left: 4px solid #3273dc; padding: 1rem 1.25rem; margin: 1.5rem 0; border-radius: 4px;">
-<strong style="color: #1a4a6e;">📰 Latest news <i>(June 2, 2026)</i></strong><br/>
-<span style="color: #2c5a7a;">We have begun a research period focusing on <a href="https://digitalevidencetoolkit.org/tools/zeitwerk-timestamping/">Zeitwerk</a>, our new free and open-source timestamping service, thanks to support from the <a href="https://prototypefund.de" style="color: #3273dc;">Prototype Fund</a>.</span><br/>
+<strong style="color: #1a4a6e;">📰 Latest news <i>(December 2, 2026)</i></strong><br/>
+<span style="color: #2c5a7a;">We presented <a href="https://digitalevidencetoolkit.org/tools/zeitwerk-timestamping/">Zeitwerk</a>, our free and open-source timestamping service, at the <a href="https://prototypefund.de" style="color: #3273dc;">Prototype Fund</a> Demo Day. Two witnesses are live. <a href="https://digitalevidencetoolkit.org/news/zeitwerk-demo-day/" style="color: #3273dc;">Read the write-up and slides</a>.</span><br/>
 <span style="color: #2c5a7a">We are also deploying <a href="https://evidx.de/?campaign=dept" style="color: #3273dc;">evidx.de</a> to pilot media partners. Built in partnership with <a href="https://dot.studio" style="color: #3273dc;">Dot•Studio</a>, bootstrapped by the <a href="https://www.miz-babelsberg.de/" style="color: #3273dc;">Babelsberg Media Innovation Center</a>.</span>
 </div>
 
