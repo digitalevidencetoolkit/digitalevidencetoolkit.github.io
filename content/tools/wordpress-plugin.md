@@ -52,6 +52,10 @@ The plugin's architecture places content provenance and legal verification at th
 
 ---
 
+Need to capture web pages as evidence today? [evidx](https://www.evidx.de/?campaign=dept-wordpress-plugin) archives them as signed, tamper-evident web archives.
+
+---
+
 **Access the WordPress plugin and stay informed**
 
 Reach out to `<hi@digitalevidencetoolkit.org>` or subscribe to our newsletter:

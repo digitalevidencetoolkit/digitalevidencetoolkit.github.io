@@ -5,7 +5,7 @@ description: "One-click browser tool to archive and annotate webpages with chain
 tags: ["prototype", "browser-extension", "qldb", "aws", "chain-of-custody"]
 ---
 
-> **📚 Historical Documentation:** This page documents the original DEPToolkit prototype. Please note that AWS QLDB, which was used in this implementation, has been deprecated and will reach end of support on July 31, 2025. For current solutions, see our [web archiving tools](/tools/webpage-archiving).
+> **📚 Historical Documentation:** This page documents the original DEPToolkit prototype. AWS QLDB, which was used in this implementation, reached end of support on July 31, 2025. We have since had another go at web evidence with [evidx, a new product for newsrooms](https://www.evidx.de/?campaign=dept-prototype).
 
 Welcome to the documentation of the Digital Evidence Preservation Toolkit, a one-click tool to archive and annotate webpages while demonstrating chain of custody throughout. The Toolkit is a proof-of-concept software for researchers and small teams sifting through online material.
 

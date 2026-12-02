@@ -1,40 +1,39 @@
 ---
 title: "Archive Webpages with Proof of Integrity"
 date: 2024-06-01
-description: "One-click browser extension for archiving webpages with cryptographic proof and tamper-evident storage. Perfect for legal research, journalism, and compliance. Generate court-ready digital evidence records."
+lastmod: 2026-12-02
+description: "Archive webpages with proof of integrity. After our 2021 prototype, we had another go with evidx: signed web archives and a shared workflow for newsrooms."
 tags: ["web-archiving", "browser-extension", "evidence-preservation", "cryptographic-proof"]
 ---
 
-> **⚠️ Important Notice:** AWS QLDB, one of the storage backends mentioned in this documentation, will reach end of support on July 31, 2025. We recommend using alternative immutable storage solutions. For more information, see [AWS documentation](https://docs.aws.amazon.com/qldb/latest/developerguide/document-history.html).
+**We have had another go at archiving webpages with proof of integrity: [evidx, web evidence archiving for newsrooms](https://www.evidx.de/?campaign=dept-webpage-archiving).** It is a new product with a narrower audience, investigative journalists and their teams. 
 
-The Digital Evidence Preservation Toolkit (DEPT) offers a seamless way to capture and authenticate web content while ensuring a verifiable chain of custody. Our one-click browser extension allows you to archive webpages with cryptographic proof, making them admissible in legal, journalistic, and research contexts.
-
-Every saved webpage is stored alongside metadata, DNS records, in tamper-evident data structures, ensuring long-term integrity. Whether you’re investigating misinformation, documenting critical online evidence, or preserving web pages for compliance, our solution guarantees authenticity you can trust.
-
-![Untitled](/images/architecture.png)
+Alongside capture, it takes on a different problem: how a newsroom organises, shares and publishes its sources together.
 
 ---
 
-#### Key Features:
+#### What evidx does
 
-- ✅ **One-Click Webpage Archiving** – Save full pages, screenshots, and metadata instantly.
-- ✅ **Tamper-Proof Ledger** – Cryptographic proof of integrity and a verifiable chain of custody.
-- ✅ **Secure Storage & Searchable Library** – Easily retrieve and annotate archived pages.
-- ✅ **Exportable & Court-Ready** – Generate legally admissible digital records.
+- ✅ **Captures the whole page, not a picture of it** – every request and response between your browser and the site is recorded in a [WACZ file](https://www.evidx.de/news/what-is-a-wacz-file?campaign=dept-webpage-archiving), so the page replays as it was, scripts and all, social media and logged-in content included.
+- ✅ **Proves integrity from the moment of capture** – each capture is signed and timestamped, and a signed chain-of-custody log records everything that happens to it afterwards.
+- ✅ **Fits the newsroom workflow** – organise captures into shared collections, deep-link to the exact highlight, and publish or embed a capture alongside your story.
+- ✅ **Private by default** – captures are made on your machine. You decide what goes to your own server, and what to publish for others to verify.
 
----
-
-#### How It Works
-
-Our browser extension (JavaScript & WebExtensions API) enables seamless webpage capture, storing screenshots and full-page HTML archives. These records are then processed by our Node.js & TypeScript backend, which verifies integrity using SHA-256 hashing and records transactions in a ledger database (AWS QLDB or alternative immutable storage).
-
-The archived content is accessible through our SvelteKit-powered UI, which allows users to search, annotate, and export their saved records. Data can be securely stored locally or synced with an Amazon S3 bucket for long-term encrypted archiving.
-
-API integrations with Microsoft Relativity, Strapi, Notion, and Uwazi may extend these capabilities, enabling legal professionals and researchers to integrate web evidence directly into their existing case management systems.
+Read [why a screenshot won't survive a legal challenge](https://www.evidx.de/news/beyond-screenshots?campaign=dept-webpage-archiving), follow the [step-by-step guide](https://www.evidx.de/news/how-to-use-evidx?campaign=dept-webpage-archiving), or [talk to the evidx team](https://www.evidx.de/contact?campaign=dept-webpage-archiving).
 
 ---
 
-**Access the web archiving tools and stay informed**
+#### The 2021 prototype
+
+The Digital Evidence Preservation Toolkit (DEPT) prototype was a one-click browser extension. It saved full pages, screenshots and metadata into a tamper-evident ledger, so that every capture carried a chain of custody from the first click.
+
+![Architecture of the 2021 DEPT prototype](/images/architecture.png)
+
+Its storage backend, AWS QLDB, reached end of support on July 31, 2025, and the prototype is now dormant. Its [documentation stays online](/tools/original-dept-prototype/).
+
+---
+
+**Stay informed**
 
 Reach out to `<hi@digitalevidencetoolkit.org>` or subscribe to our newsletter:
 

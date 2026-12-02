@@ -28,9 +28,9 @@ Architecture and workflow graphics by [La Loma](https://laloma.info). Newsletter
 
 ### About our funding
 
-The [original Toolkit prototype](/tools/webpage-archiving/) was built and released in August 2021 with the support of the Prototype Fund, the German Federal Ministry for Education and Research (BMBF, grant number 01IS21S26), the Open Knowledge Foundation, with an additional contribution from Amazon Web Services – all of which ended in 2021.
+The [original Toolkit prototype](/tools/original-dept-prototype/) was built and released in August 2021 with the support of the Prototype Fund, the German Federal Ministry for Education and Research (BMBF, grant number 01IS21S26), the Open Knowledge Foundation, with an additional contribution from Amazon Web Services – all of which ended in 2021.
 
-In December 2025, the Toolkit received investment from the Babelsberg Media Innovation Center to develop a sustainable business plan and product targeting the investigative journalism vertical. The result is [the evidx.de](https://evidx.de) product.
+In December 2025, the Toolkitand DOT Studio received investment from the [Babelsberg Media Innovation Center](https://www.miz-babelsberg.de/) to develop a sustainable business plan and product targeting the investigative journalism vertical. The result is [evidx, web evidence archiving for newsrooms](https://www.evidx.de/?campaign=dept-about).
 
 [Zeitwerk](/tools/zeitwerk-timestamping/), our open-source timestamping service, is funded by the Federal Ministry of Education and Research under grant number 16IS26S28, administered through the Prototype Fund.
 

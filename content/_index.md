@@ -7,7 +7,7 @@ lastmod: 2025-12-01
 <div style="background: linear-gradient(135deg, #e8f4f8 0%, #d4e9f0 100%); border-left: 4px solid #3273dc; padding: 1rem 1.25rem; margin: 1.5rem 0; border-radius: 4px;">
 <strong style="color: #1a4a6e;">📰 Latest news <i>(December 2, 2026)</i></strong><br/>
 <span style="color: #2c5a7a;">We presented <a href="https://digitalevidencetoolkit.org/tools/zeitwerk-timestamping/">Zeitwerk</a>, our free and open-source timestamping service, at the <a href="https://prototypefund.de" style="color: #3273dc;">Prototype Fund</a> Demo Day. Two witnesses are live. <a href="https://digitalevidencetoolkit.org/news/zeitwerk-demo-day/" style="color: #3273dc;">Read the write-up and slides</a>.</span><br/>
-<span style="color: #2c5a7a">We are also deploying <a href="https://evidx.de/?campaign=dept" style="color: #3273dc;">evidx.de</a> to pilot media partners. Built in partnership with <a href="https://dot.studio" style="color: #3273dc;">Dot•Studio</a>, bootstrapped by the <a href="https://www.miz-babelsberg.de/" style="color: #3273dc;">Babelsberg Media Innovation Center</a>.</span>
+<span style="color: #2c5a7a">We are also deploying <a href="https://www.evidx.de/?campaign=dept-home" style="color: #3273dc;">evidx, our web evidence archiving tool</a>, to pilot media partners. Built in partnership with <a href="https://dot.studio" style="color: #3273dc;">Dot•Studio</a>, bootstrapped by the <a href="https://www.miz-babelsberg.de/" style="color: #3273dc;">Babelsberg Media Innovation Center</a>.</span>
 </div>
 
 ---
@@ -90,7 +90,7 @@ Each project is independent but they share a baseplate of principles and design 
 <div class="brick-phase">Capture &amp; Archive</div>
 <div class="brick-name">evidx.de</div>
 <div class="brick-desc">Capture, cryptographically sign, and preserve web content — creating tamper-evident archives that hold up under scrutiny. On your infrastructure, under your control.</div>
-<a class="brick-link" href="https://evidx.de/?campaign=dept">→ evidx.de</a>
+<a class="brick-link" href="https://www.evidx.de/?campaign=dept-home">→ Archive web evidence with evidx</a>
 </div>
 <div class="brick brick-orange">
 <div class="brick-studs"><span class="stud"></span><span class="stud"></span></div>
