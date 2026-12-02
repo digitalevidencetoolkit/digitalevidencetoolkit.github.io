@@ -1,5 +1,7 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Open-Source on The Digital Evidence Preservation Toolkit</title><link>https://digitalevidencetoolkit.org/tags/open-source</link><author>Basile Simon</author><description>Preserve, authenticate and present digital evidence with advanced chain-of-custody tracking. Ensure data integrity and courtroom-ready results for legal professionals, archivists, and investigators.</description><generator>Hugo 0.158.0</generator><language>en</language><copyright>Copyright 2020-2026 Basile Simon. Licensed under CC BY 4.0.</copyright><lastBuildDate>Thu, 01 Jan 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://digitalevidencetoolkit.org/tags/open-source/index.xml" rel="self" type="application/rss+xml"/><dc:rights>CC BY 4.0</dc:rights><dc:license>https://creativecommons.org/licenses/by/4.0/</dc:license><item><title>Zeitwerk — Trusted timestamps without the blockchain</title><link>https://digitalevidencetoolkit.org/tools/zeitwerk-timestamping</link><pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate><author>Basile Simon</author><dc:creator>Basile Simon</dc:creator><guid>https://digitalevidencetoolkit.org/tools/zeitwerk-timestamping/</guid><description>Zeitwerk is a free, open-source timestamping service built on a coordinated federation of independent European operators, with no cryptocurrency dependency.</description><content:encoded><![CDATA[<p>In our constituencies, proving that a file existed exactly like this before a potential controversy is a requirement. <em>&ldquo;I owned a copy of this file at this date,&rdquo;</em> I want to be able to say to a court.</p>
-<p><strong>Timestamping is how you prove it — and as AI-generated content erodes baseline trust in digital media, it&rsquo;s becoming critical infrastructure for democracy. Today&rsquo;s options are inadequate: legal notaries are expensive and inaccessible, commercial services create vendor lock-in, and Bitcoin-based solutions tie essential infrastructure to an energy-intensive system with volatile governance.</strong></p>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Open-Source on The Digital Evidence Preservation Toolkit</title><link>https://digitalevidencetoolkit.org/tags/open-source</link><author>Basile Simon</author><description>Preserve, authenticate and present digital evidence with advanced chain-of-custody tracking. Ensure data integrity and courtroom-ready results for legal professionals, archivists, and investigators.</description><generator>Hugo 0.158.0</generator><language>en</language><copyright>Copyright 2020-2026 Basile Simon. Licensed under CC BY 4.0.</copyright><lastBuildDate>Thu, 01 Jan 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://digitalevidencetoolkit.org/tags/open-source/index.xml" rel="self" type="application/rss+xml"/><dc:rights>CC BY 4.0</dc:rights><dc:license>https://creativecommons.org/licenses/by/4.0/</dc:license><item><title>Zeitwerk — Trusted timestamps without the blockchain</title><link>https://digitalevidencetoolkit.org/tools/zeitwerk-timestamping</link><pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate><author>Basile Simon</author><dc:creator>Basile Simon</dc:creator><guid>https://digitalevidencetoolkit.org/tools/zeitwerk-timestamping/</guid><description>Zeitwerk is a free, open-source timestamping service: independent witnesses sign and publish every fingerprint, every hour, so a lost receipt can be rebuilt from the public record. No cryptocurrency involved.</description><content:encoded><![CDATA[<p>In our constituencies, proving that a file existed exactly like this before a potential controversy is a requirement.</p>
+<p><em>&ldquo;I owned a copy of this file at this date,&rdquo;</em> I want to be able to say to a court.</p>
+<p><strong>Timestamping is how you prove this — and as AI-generated content erodes baseline trust in digital media, it&rsquo;s becoming critical infrastructure for democracy.</strong></p>
+<p><strong>We find today&rsquo;s options somewhat inadequate: legal notaries are expensive and inaccessible, commercial services create vendor lock-in, and Bitcoin-based solutions tie essential infrastructure to an energy-intensive system with volatile governance.</strong></p>
 <style>
 .zeitwerk-intro { display: flex; align-items: center; gap: 2rem; margin: 1.5rem 0; }
 .zeitwerk-intro img { width: 50%; flex-shrink: 0; }
@@ -11,21 +13,22 @@
 </style>
 <div class="zeitwerk-intro">
   <img src="/images/logo-zeitwerk.png" alt="Zeitwerk logo" />
-  <p><b>Zeitwerk</b> is a free, open-source timestamping service whose trust comes from a coordinated federation of independent 🇪🇺 European operators — with cross-witness transparency built in and no cryptocurrency dependency.</p>
+  <p><b>Zeitwerk</b> is a free, open-source timestamping service. Independent organisations run <b>witnesses</b> that sign every fingerprint they receive, every hour, and publish the whole list for anyone to copy – with no cryptocurrency dependency.</p>
 </div>
 <hr>
 <h4 id="how-it-works">How it works</h4>
-<pre tabindex="0"><code>You submit a hash          →    Witness A signs it
-                           →    Witness B signs it
-                           →    Witness C signs it
+<pre tabindex="0"><code>You hash a file            →    a 32-byte SHA-256 fingerprint
                                     ↓
-                           Witnesses cross-verify
-                           each other&#39;s checkpoints
+                           Each witness sorts an hour&#39;s
+                           fingerprints into one tree
+                           and signs the root
                                     ↓
-                         You receive a proof bundle
-                         verifiable offline, forever
-</code></pre><p>Proofs are self-contained. They don&rsquo;t expire, don&rsquo;t require Zeitwerk to keep existing, and don&rsquo;t need any blockchain to verify. A proof generated today will still be checkable in twenty years with nothing but the standalone verifier and the file it certifies.</p>
-<p>Zeitwerk is built to interoperate, not replace — it exports RFC 3161 and C2PA-compatible proofs for existing workflows, and can read OpenTimestamps files, so adopting it is an upgrade path rather than a fork.</p>
+                           The whole list is published,
+                           and copied by others
+                                    ↓
+                           Lost your receipt? Rebuild it
+                           from the hash and any copy
+</code></pre><p>You only ever send the fingerprint / the hash, and obviously never the file itself. Even if Zeitwerk itself is gone, you can rebuild a lost receipt offline from the file&rsquo;s hash and any copy of the list, because your receipt is mere arithmetic on a public list.</p>
 <hr>
 <h3 id="how-it-compares">How it compares</h3>
 <style>
@@ -55,26 +58,34 @@
 }
 </style>
 <div class="zw-features">
-  <span>✅ Self-hostable</span>
   <span>✅ No cryptocurrency</span>
-  <span>✅ Federated trust</span>
-  <span>✅ Free for public-interest use</span>
+  <span>✅ Independent witnesses</span>
+  <span>✅ Rebuildable receipts</span>
+  <span>✅ Self-hostable</span>
+  <span>✅ Free and open source</span>
 </div>
-<p><strong>The alternatives, in brief:</strong></p>
+<p><strong>The alternatives:</strong></p>
 <ul class="zw-competitors">
-  <li><strong>OpenTimestamps</strong> — self-hostable and free, but Bitcoin-dependent, with no federation between its calendar servers</li>
+  <li><strong>OpenTimestamps</strong> — self-hostable and free, but Bitcoin-dependent, and if you lose the receipt you lose the proof</li>
   <li><strong>eIDAS Qualified Timestamps</strong> — no crypto, but centralised, proprietary, costly, and legally privileged in court (Zeitwerk complements rather than replaces it)</li>
   <li><strong>OriginStamp, Chainpoint</strong> (now defunct) — commercial services, varying crypto use, no federation</li>
   <li><strong>Certificate Transparency</strong> — federated and free, but scoped to TLS certificate infrastructure only</li>
 </ul>
+<p>A side-by-side comparison with RFC 3161, OpenTimestamps, Authentic Memory and Archive Transparency is in the annex of our <a href="/talks/zeitwerk-demo-day-2026.pdf">Demo Day slides (PDF)</a>.</p>
 <hr>
 <h4 id="who-is-it-for">Who is it for?</h4>
 <p>Researchers · Archivists · Software maintainers · Journalists · Public institutions · Developers integrating timestamping into their tools</p>
 <hr>
 <h4 id="status">Status</h4>
-<p>Zeitwerk is in active development, funded by <a href="https://prototypefund.de">Prototype Fund</a> (2026 cohort). The goal is a coordinated European federation: shared protocols, recruited institutional operators, and a sustainability plan independent of any single funder or company.</p>
+<p>Zeitwerk v0 is live, with two witnesses: ours since 12 November 2026, and Olaia.eu&rsquo;s since 20 November. Our record is copied on GitHub and Codeberg, and mirrored by the Guardian Project and Authentic Memory. See them live at <a href="https://zeitwerk.digitalevidencetoolkit.org">zeitwerk.digitalevidencetoolkit.org</a>.</p>
+<p>Next: cross-signing between witnesses, publishing key rotations, and working with RFC 3161 tokens and plain OpenSSL verification.</p>
+<p>Zeitwerk was funded by the <a href="https://prototypefund.de">Prototype Fund</a> (2026 cohort). We presented it at Demo Day: <a href="/news/zeitwerk-demo-day/">write-up and slides</a>.</p>
+<p><img src="/images/zeitwerk-demo-day.jpg" alt="Basile Simon on stage at bUm, holding a microphone and presenting Zeitwerk">
+<em>Photo courtesy Prototype Fund</em></p>
+<h4 id="be-a-witness">Be a witness</h4>
+<p>A witness costs 32 bytes an hour, a 512 MB machine and one TXT record in your DNS zone. If your institution would like to be one, write to <code>&lt;hi@digitalevidencetoolkit.org&gt;</code>.</p>
 <hr>
 <p><strong>Stay informed</strong></p>
 <p>Reach out to <code>&lt;hi@digitalevidencetoolkit.org&gt;</code> or subscribe to our newsletter:</p>
 <iframe src="https://digitalevidencetoolkit.substack.com/embed" width="100%" height="320" style="border:0px solid #EEE; background:white;" frameborder="0" scrolling="no"></iframe>
-]]></content:encoded><category>timestamping</category><category>open-source</category><category>integrity</category><category>evidence-preservation</category><dc:description>Zeitwerk is a free, open-source timestamping service built on a coordinated federation of independent European operators, with no cryptocurrency dependency.</dc:description><dc:date>2026-01-01T00:00:00Z</dc:date><dc:rights>CC BY 4.0</dc:rights><dc:license>https://creativecommons.org/licenses/by/4.0/</dc:license></item></channel></rss>
+]]></content:encoded><category>timestamping</category><category>open-source</category><category>integrity</category><category>evidence-preservation</category><dc:description>Zeitwerk is a free, open-source timestamping service: independent witnesses sign and publish every fingerprint, every hour, so a lost receipt can be rebuilt from the public record. No cryptocurrency involved.</dc:description><dc:date>2026-01-01T00:00:00Z</dc:date><dc:rights>CC BY 4.0</dc:rights><dc:license>https://creativecommons.org/licenses/by/4.0/</dc:license></item></channel></rss>
