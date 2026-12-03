@@ -51,6 +51,7 @@ permalinks:
 outputs:
   home:
     - html
+    - rss
   news:
     - html
     - feed
