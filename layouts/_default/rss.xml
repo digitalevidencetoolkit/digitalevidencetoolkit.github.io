@@ -37,7 +37,7 @@
      xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>{{ if eq .Title .Site.Title }}{{ .Site.Title }}{{ else }}{{ with .Title }}{{ . }} on {{ end }}{{ .Site.Title }}{{ end }}</title>
-    <link>{{ .Permalink | strings.TrimSuffix "/" }}</link>
+    <link>{{ .Permalink }}</link>
     <author>{{ .Site.Params.author }}</author>
     <description>{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.description }}{{ end }}</description>
     <generator>Hugo {{ hugo.Version }}</generator>
@@ -52,7 +52,7 @@
     {{- range $pages }}
     <item>
       <title>{{ .Title }}</title>
-      <link>{{ .Permalink | strings.TrimSuffix "/" }}</link>
+      <link>{{ .Permalink }}</link>
       <pubDate>{{ .PublishDate.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
       {{- with $authorName }}
       <author>{{ . }}</author>
